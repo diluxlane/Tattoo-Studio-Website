@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tattoo Studio — Tatoueur professionnel à Nancy</title>
+<meta name="description" content="Tattoo Studio, tatoueur professionnel à Nancy : pièces personnalisées, flash, cover et retouches. Trois artistes, un studio, une seule obsession : l'encre.">
+<meta name="theme-color" content="#0a0a09">
+<link rel="canonical" href="https://tattoo-studio-website-zyberlane.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tattoo Studio — Tatoueur professionnel à Nancy">
+<meta property="og:description" content="Pièces personnalisées, flash, cover et retouches. Trois artistes, un studio à Nancy.">
+<meta property="og:image" content="https://tattoo-studio-website-zyberlane.vercel.app/img/og-cover.jpg">
+<meta property="og:url" content="https://tattoo-studio-website-zyberlane.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/playfair.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-1-1800.webp" imagesrcset="img/hero-1-900.webp 900w, img/hero-1-1800.webp 1800w" imagesizes="100vw">
+<link rel="stylesheet" href="styles.css">
+<noscript><style>.loader{display:none!important}body.is-locked{overflow:auto!important}</style></noscript>
+</head>
+<body>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <span class="loader__word">Tattoo Studio</span>
+    <span class="loader__count" id="loaderCount">0</span>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#top">Tattoo Studio</a>
+  <nav class="nav__links" aria-label="Navigation principale">
+    <a href="#studio">Le studio</a>
+    <a href="#tattoos">Les tattoos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu__links" aria-label="Menu">
+    <a href="#studio">Le studio</a>
+    <a href="#tattoos">Les tattoos</a>
+    <a href="#artistes">Les artistes</a>
+    <a href="#faq">F.A.Q.</a>
+    <a href="#contact">Prends rendez-vous</a>
+  </nav>
+  <p class="menu__foot">Nancy, Grand Est — France</p>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__slides" id="heroSlides">
+      <div class="hero__slide is-active">
+        <picture>
+          <source media="(max-width: 700px)" srcset="img/hero-1-900.webp">
+          <img src="img/hero-1-1800.webp" alt="Portrait d'un homme tatoué, main sur le visage" width="1800" height="1200" fetchpriority="high">
+        </picture>
+      </div>
+      <div class="hero__slide">
+        <picture>
+          <source media="(max-width: 700px)" srcset="img/hero-2-900.webp">
+          <img src="img/hero-2-1800.webp" alt="Tatoueur en studio, bras croisés" width="1800" height="1200" loading="lazy">
+        </picture>
+      </div>
+      <div class="hero__slide">
+        <picture>
+          <source media="(max-width: 700px)" srcset="img/hero-3-900.webp">
+          <img src="img/hero-3-1800.webp" alt="Détail d'un tatouage sur un bras" width="1800" height="1200" loading="lazy">
+        </picture>
+      </div>
+      <div class="hero__slide">
+        <picture>
+          <source media="(max-width: 700px)" srcset="img/hero-4-900.webp">
+          <img src="img/hero-4-1800.webp" alt="Portrait en noir et blanc d'un homme tatoué" width="1800" height="1200" loading="lazy">
+        </picture>
+      </div>
+    </div>
+
+    <div class="hero__frame" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="hero__inner">
+      <h1 class="hero__title">
+        <span class="hero__line"><span>Tattoo</span></span>
+        <span class="hero__line"><span>Studio</span></span>
+      </h1>
+      <p class="hero__sub"><span>Tatoueur professionnel à Nancy</span></p>
+      <div class="pager hero__pager" role="tablist" aria-label="Images d'accueil">
+        <button type="button" class="is-active" role="tab" aria-selected="true" aria-label="Image 1">1</button>
+        <button type="button" role="tab" aria-selected="false" aria-label="Image 2">2</button>
+        <button type="button" role="tab" aria-selected="false" aria-label="Image 3">3</button>
+        <button type="button" role="tab" aria-selected="false" aria-label="Image 4">4</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CE QU'ON FAIT -->
+  <section class="services" id="services">
+    <div class="wrap services__grid">
+      <header class="services__head">
+        <p class="eyebrow" data-reveal>Tattoo studio</p>
+        <h2 class="h2" data-split>Ce qu'on fait</h2>
+      </header>
+
+      <ul class="services__list">
+        <li class="svc" data-reveal>
+          <span class="svc__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 20l3.2-.7L20 6.5 17.5 4 4.7 16.8 4 20z"/><path d="M15.5 6l2.5 2.5"/></svg>
+          </span>
+          <div>
+            <h3>Personnalisé</h3>
+            <p>Création de dessins uniques selon vos envies.</p>
+          </div>
+        </li>
+        <li class="svc" data-reveal>
+          <span class="svc__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M13 2L4.5 13.5H10l-1 8.5 8.5-11.5H12l1-8.5z"/></svg>
+          </span>
+          <div>
+            <h3>Flash</h3>
+            <p>Collection de tatouages prédessinés disponibles.</p>
+          </div>
+        </li>
+        <li class="svc" data-reveal>
+          <span class="svc__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3l8 4.5-8 4.5-8-4.5L12 3z"/><path d="M4 12l8 4.5 8-4.5"/><path d="M4 16.5L12 21l8-4.5"/></svg>
+          </span>
+          <div>
+            <h3>Cover</h3>
+            <p>Recouvrement de tatouages anciens.</p>
+          </div>
+        </li>
+        <li class="svc" data-reveal>
+          <span class="svc__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M14.5 3.5l6 6-3 3-6-6 3-3z"/><path d="M11.5 6.5l-6.9 6.9a3 3 0 000 4.2l1.8 1.8a3 3 0 004.2 0l6.9-6.9"/><path d="M6 18l-2 2"/></svg>
+          </span>
+          <div>
+            <h3>Retouches</h3>
+            <p>Corrections ou reprises sur tatouages existants.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- LE STUDIO -->
+  <section class="studio" id="studio">
+    <div class="wrap studio__grid">
+      <div class="studio__media" data-reveal>
+        <div class="studio__frames" id="studioFrames">
+          <img class="is-active" src="img/studio-1-1100.webp" srcset="img/studio-1-700.webp 700w, img/studio-1-1100.webp 1100w" sizes="(max-width: 900px) 90vw, 44vw" alt="Tatoueur au travail dans le studio" width="1100" height="1375" loading="lazy">
+          <img src="img/studio-2-1100.webp" srcset="img/studio-2-700.webp 700w, img/studio-2-1100.webp 1100w" sizes="(max-width: 900px) 90vw, 44vw" alt="Deux tatoueurs travaillant côte à côte" width="1100" height="1375" loading="lazy">
+          <img src="img/studio-3-1100.webp" srcset="img/studio-3-700.webp 700w, img/studio-3-1100.webp 1100w" sizes="(max-width: 900px) 90vw, 44vw" alt="Séance de tatouage en noir et blanc" width="1100" height="1375" loading="lazy">
+        </div>
+        <div class="studio__caption">
+          <span class="eyebrow">Atelier — Nancy</span>
+        </div>
+      </div>
+
+      <div class="studio__body">
+        <h2 class="h2" data-split>Le studio</h2>
+        <p data-reveal>Un atelier de tatouage à Nancy, pensé comme un espace de travail calme : lumière basse, matériel stérile, musique choisie par l'artiste qui pique. Ici, chaque projet commence par une conversation et finit sur la peau, sans intermédiaire.</p>
+        <p data-reveal>Trois artistes, trois univers — blackwork, fine line, réalisme — et une même exigence : un dessin qui tient dans le temps, posé proprement, du premier trait au dernier soin.</p>
+
+        <div class="pager studio__pager" role="tablist" aria-label="Images du studio">
+          <button type="button" class="is-active" role="tab" aria-selected="true" aria-label="Photo 1">1</button>
+          <button type="button" role="tab" aria-selected="false" aria-label="Photo 2">2</button>
+          <button type="button" role="tab" aria-selected="false" aria-label="Photo 3">3</button>
+        </div>
+
+        <a class="btn" href="#tattoos" data-reveal>Galerie</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LES TATTOOS -->
+  <section class="tattoos" id="tattoos">
+    <header class="section-head">
+      <p class="eyebrow" data-reveal>Tattoo studio</p>
+      <h2 class="h2" data-split>Les Tattoos</h2>
+    </header>
+
+    <div class="wrap tattoos__grid" id="tattooGrid">
+      <figure class="tattoo tattoo--tall" data-reveal><img src="img/tattoo-1.webp" alt="Manchette florale tatouée sur un bras" width="900" height="1125" loading="lazy"></figure>
+      <figure class="tattoo tattoo--xtall" data-reveal><img src="img/tattoo-2.webp" alt="Tatouage sur un torse" width="900" height="1200" loading="lazy"></figure>
+      <figure class="tattoo tattoo--wide" data-reveal><img src="img/tattoo-3.webp" alt="Tatouage sur un bras" width="900" height="600" loading="lazy"></figure>
+      <figure class="tattoo tattoo--tall" data-reveal><img src="img/tattoo-4.webp" alt="Bras levé couvert de tatouages" width="900" height="1125" loading="lazy"></figure>
+      <figure class="tattoo tattoo--wide" data-reveal><img src="img/tattoo-5.webp" alt="Mains tatouées" width="900" height="600" loading="lazy"></figure>
+      <figure class="tattoo tattoo--tall" data-reveal><img src="img/tattoo-6.webp" alt="Tatouage tribal sur un bras" width="900" height="1125" loading="lazy"></figure>
+    </div>
+
+    <div class="tattoos__foot">
+      <p class="eyebrow" data-reveal>Retrouvez tous les tattoos</p>
+      <div class="pager" role="tablist" aria-label="Galeries">
+        <button type="button" class="is-active" role="tab" aria-selected="true" aria-label="Galerie 1">1</button>
+        <button type="button" role="tab" aria-selected="false" aria-label="Galerie 2">2</button>
+        <button type="button" role="tab" aria-selected="false" aria-label="Galerie 3">3</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- LES ARTISTES -->
+  <section class="artists" id="artistes">
+    <header class="section-head">
+      <p class="eyebrow" data-reveal>Tattoo studio</p>
+      <h2 class="h2" data-split>Les Artistes</h2>
+    </header>
+
+    <div class="wrap artists__grid">
+      <article class="artist" data-reveal>
+        <div class="artist__media"><img src="img/artist-1.webp" alt="Megan Steiner, tatoueuse" width="700" height="933" loading="lazy"></div>
+        <h3 class="artist__name">Megan Steiner</h3>
+        <p class="artist__role">Tatoueuse</p>
+        <ul class="artist__social">
+          <li><a href="#" class="dead" data-credits aria-label="Instagram (désactivé) — Megan Steiner"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a></li>
+          <li><a href="#" class="dead" data-credits aria-label="Facebook (désactivé) — Megan Steiner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 8.5h2.2V5.8h-2.4c-2.4 0-3.6 1.4-3.6 3.7v1.7H8.4v2.8h2.3V21h3v-7h2.4l.4-2.8h-2.8V9.6c0-.8.2-1.1.8-1.1z"/></svg></a></li>
+          <li><a href="#" class="dead" data-credits aria-label="TikTok (désactivé) — Megan Steiner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3.5v9.9a2.9 2.9 0 11-2.4-2.85"/><path d="M14 3.5c.4 2 1.9 3.4 4 3.6"/></svg></a></li>
+        </ul>
+      </article>
+
+      <article class="artist" data-reveal>
+        <div class="artist__media"><img src="img/artist-2.webp" alt="Joe Cagor, tatoueur" width="700" height="933" loading="lazy"></div>
+        <h3 class="artist__name">Joe Cagor</h3>
+        <p class="artist__role">Tatoueur</p>
+        <ul class="artist__social">
+          <li><a href="#" class="dead" data-credits aria-label="Instagram (désactivé) — Joe Cagor"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a></li>
+          <li><a href="#" class="dead" data-credits aria-label="Facebook (désactivé) — Joe Cagor"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 8.5h2.2V5.8h-2.4c-2.4 0-3.6 1.4-3.6 3.7v1.7H8.4v2.8h2.3V21h3v-7h2.4l.4-2.8h-2.8V9.6c0-.8.2-1.1.8-1.1z"/></svg></a></li>
+          <li><a href="#" class="dead" data-credits aria-label="TikTok (désactivé) — Joe Cagor"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3.5v9.9a2.9 2.9 0 11-2.4-2.85"/><path d="M14 3.5c.4 2 1.9 3.4 4 3.6"/></svg></a></li>
+        </ul>
+      </article>
+
+      <article class="artist" data-reveal>
+        <div class="artist__media"><img src="img/artist-3.webp" alt="Rafael Silva, tatoueur" width="700" height="933" loading="lazy"></div>
+        <h3 class="artist__name">Rafael Silva</h3>
+        <p class="artist__role">Tatoueur</p>
+        <ul class="artist__social">
+          <li><a href="#" class="dead" data-credits aria-label="Instagram (désactivé) — Rafael Silva"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a></li>
+          <li><a href="#" class="dead" data-credits aria-label="Facebook (désactivé) — Rafael Silva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 8.5h2.2V5.8h-2.4c-2.4 0-3.6 1.4-3.6 3.7v1.7H8.4v2.8h2.3V21h3v-7h2.4l.4-2.8h-2.8V9.6c0-.8.2-1.1.8-1.1z"/></svg></a></li>
+          <li><a href="#" class="dead" data-credits aria-label="TikTok (désactivé) — Rafael Silva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3.5v9.9a2.9 2.9 0 11-2.4-2.85"/><path d="M14 3.5c.4 2 1.9 3.4 4 3.6"/></svg></a></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="wrap faq__grid">
+      <div class="faq__col">
+        <p class="eyebrow" data-reveal>Tattoo studio</p>
+        <h2 class="h2" data-split>F.A.Q.</h2>
+
+        <div class="acc" id="acc">
+          <div class="acc__item is-open">
+            <button class="acc__q" type="button" aria-expanded="true">
+              <span>Combien coûte un tatouage ?</span>
+              <span class="acc__icon" aria-hidden="true"></span>
+            </button>
+            <div class="acc__a">
+              <div class="acc__inner">
+                <p>Le tarif dépend du dessin, de la taille et de l'emplacement. Un projet est chiffré après la première discussion, avant tout rendez-vous : le devis reste ferme une fois le dessin validé. Un acompte est demandé pour bloquer la date.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="acc__item">
+            <button class="acc__q" type="button" aria-expanded="false">
+              <span>Combien de temps faut-il pour guérir un tatouage ?</span>
+              <span class="acc__icon" aria-hidden="true"></span>
+            </button>
+            <div class="acc__a">
+              <div class="acc__inner">
+                <p>La peau se referme en deux à trois semaines ; la cicatrice reste active deux à trois mois. On évite le sport, le soleil et les bains pendant les premiers jours, et on suit la fiche de soins remise à la fin de la séance.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="acc__item">
+            <button class="acc__q" type="button" aria-expanded="false">
+              <span>Que se passe-t-il si j'ai une condition médicale ?</span>
+              <span class="acc__icon" aria-hidden="true"></span>
+            </button>
+            <div class="acc__a">
+              <div class="acc__inner">
+                <p>Certaines pathologies, traitements ou allergies demandent un avis médical avant la séance. Signalez-le à la prise de rendez-vous : on adapte le protocole, ou on reporte, sans frais.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="acc__item">
+            <button class="acc__q" type="button" aria-expanded="false">
+              <span>Quels sont les soins à suivre après s'être fait tatouer ?</span>
+              <span class="acc__icon" aria-hidden="true"></span>
+            </button>
+            <div class="acc__a">
+              <div class="acc__inner">
+                <p>Nettoyage doux deux fois par jour, crème en couche fine, pas de grattage. Le film protecteur reste en place le temps indiqué par l'artiste. En cas de doute, une photo suffit : on répond.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <figure class="faq__media" data-reveal>
+        <img src="img/faq-ink.webp" alt="Éclaboussure d'encre blanche sur fond noir" width="900" height="1125" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- PRENDS RENDEZ-VOUS -->
+  <section class="booking" id="contact">
+    <div class="booking__bg" aria-hidden="true">
+      <picture>
+        <source media="(max-width: 700px)" srcset="img/booking-900.webp">
+        <img src="img/booking-1800.webp" alt="" width="1800" height="1200" loading="lazy">
+      </picture>
+    </div>
+
+    <div class="wrap booking__grid">
+      <div class="booking__title">
+        <h2 class="h2 h2--xl" data-split>Prends<br>rendez-vous</h2>
+        <p class="eyebrow" data-reveal>Pour un futur tattoo</p>
+      </div>
+
+      <form class="card" id="bookingForm" novalidate data-reveal>
+        <h3>Prêt à transformer ton idée en œuvre d'art ?</h3>
+        <p>Raconte-nous ton projet, l'emplacement et la taille. On revient vers toi sous 48 h avec une proposition et une date.</p>
+
+        <div class="field">
+          <label for="f-name">Nom et prénom</label>
+          <input id="f-name" name="name" type="text" placeholder="Nom et prénom" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="f-email">Adresse e-mail</label>
+          <input id="f-email" name="email" type="email" placeholder="Adresse e-mail" required autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="f-phone">Téléphone</label>
+          <input id="f-phone" name="phone" type="tel" placeholder="Téléphone" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="f-msg">Ton projet</label>
+          <textarea id="f-msg" name="message" rows="4" placeholder="Ton projet" required></textarea>
+        </div>
+
+        <button class="btn btn--solid" type="submit">Envoyer</button>
+        <p class="form__note" id="formNote" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer__top">
+    <h2 class="footer__brand" data-split>Tattoo Studio</h2>
+    <p class="footer__tag" data-reveal>Studio de tatouage à Nancy. Dessins sur mesure, flash, cover et retouches, du premier croquis au dernier soin.</p>
+
+    <div class="footer__cols">
+      <div class="footer__col">
+        <p class="eyebrow">Téléphone</p>
+        <button class="dead" type="button" data-credits>Sur demande</button>
+      </div>
+      <div class="footer__col">
+        <p class="eyebrow">E-mail</p>
+        <button class="btn btn--tiny" type="button" data-credits>Écrire</button>
+      </div>
+      <div class="footer__col">
+        <p class="eyebrow">Adresse</p>
+        <button class="dead" type="button" data-credits>Sur demande</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer__map">
+    <img src="img/map.webp" alt="Carte du quartier du studio à Nancy" width="1600" height="1200" loading="lazy">
+    <span class="pin pin--1" aria-hidden="true"></span>
+    <span class="pin pin--2" aria-hidden="true"></span>
+    <span class="pin pin--3" aria-hidden="true"></span>
+    <span class="map-credit">Fond de carte © Esri, HERE, Garmin, © OpenStreetMap contributors</span>
+  </div>
+
+  <div class="footer__bar">
+    <p>© 2026 Tattoo Studio — Projet concept</p>
+    <div class="footer__credits">
+      <a href="https://zyberlane.com" target="_blank" rel="noopener">Presented by Zyberlane</a>
+      <button class="info" id="infoBtn" type="button" aria-label="Crédits, conditions et confidentialité">i</button>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="creditsModal" hidden>
+  <div class="modal__card" role="dialog" aria-modal="true" aria-labelledby="creditsTitle">
+    <button class="modal__close" id="modalClose" type="button" aria-label="Fermer">✕</button>
+    <h4 id="creditsTitle">Crédits & mentions</h4>
+    <p><strong>Projet concept.</strong> Tattoo Studio est un site concept réalisé par Zyberlane : une démonstration de design et de motion, sans lien avec un studio réel.</p>
+    <p><strong>Création.</strong> Design adapté par Zyberlane d'après une référence de design non signée.</p>
+    <p><strong>Photographies.</strong> Photos libres de droits issues de Pexels, utilisées selon la licence Pexels. Fond de carte © Esri, HERE, Garmin, © OpenStreetMap contributors.</p>
+    <p><strong>Conditions.</strong> Contenus et textes fournis à titre de démonstration ; aucune réservation réelle n'est traitée par ce site.</p>
+    <p><strong>Confidentialité.</strong> Aucune donnée n'est stockée : le formulaire de contact ne fait que valider la saisie côté navigateur.</p>
+    <p><strong>Copyright.</strong> © 2026 Zyberlane. Tous droits réservés.</p>
+    <p class="modal__foot"><a href="https://zyberlane.com" target="_blank" rel="noopener">zyberlane.com</a></p>
+  </div>
+</div>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/lenis.min.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
